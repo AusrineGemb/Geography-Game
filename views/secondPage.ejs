@@ -1,0 +1,23 @@
+
+<%- include('partials/header.ejs') %>
+
+        <h1>What's the Capital of</h1>
+
+    
+    <div class="card secondWhite">
+        <div class="card-body one">
+            <p class="score">Score: <%= score %> </p>
+            <h5 class="card-title big"> <%= country %> </h5>
+            <form action="/<%= title %>" class="custon" method="post">
+                 <div class="input-group mb-3 ">
+                      <input type="hidden" name="correctCountry" value="<%= capital %>">
+        <input type="text" name="userAnswer" class="form-control" id="answer" autocomplete="off" placeholder="" aria-label="Example text with button addon" aria-describedby="button-addon1" >
+        <button class="btn btn-info" type="submit" id="button-addon1">Button</button>
+            </div>
+            </form>
+    
+        </div>
+        </div>
+
+
+<%- include('partials/footer.ejs') %>
